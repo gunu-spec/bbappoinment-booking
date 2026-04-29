@@ -1,0 +1,167 @@
+body {
+background-color: #f4f5f7;
+  font-family: Arial, sans-serif;
+color: #333;
+  margin: 0;
+    padding: 20px
+}
+
+.wrp {
+  max-width: 1100px;
+margin: 0 auto;
+    display: flex;
+flex-direction: column;
+  min-height: 95vh
+}
+
+.hdr {
+    background-color: #fff;
+  padding: 30px;
+text-align: center;
+    border-radius: 8px;
+  border: 1px solid #ddd;
+margin-bottom: 25px
+}
+
+.hdr h1 {
+  color: #0d6efd;
+    margin: 0 0 10px 0;
+}
+
+.hdr p {
+margin: 0;
+    color: #666
+}
+
+.cnt {
+  display: flex;
+    flex-direction: column;
+gap: 30px;
+    flex: 1
+}
+
+.b-sec {
+  display: grid;
+    grid-template-columns: 1fr 2fr;
+gap: 20px;
+    background: #fff;
+  padding: 20px;
+border: 1px solid #ddd;
+    border-radius: 8px
+}
+
+@media (max-width: 800px) {
+  .b-sec {
+grid-template-columns: 1fr;
+  }
+}
+
+.s-pnl {
+    background-color: #0d6efd;
+  color: #fff;
+padding: 20px;
+    border-radius: 6px
+}
+
+.s-pnl ul {
+  list-style: none;
+    padding: 0;
+margin: 0
+}
+
+.s-pnl li {
+    background: rgba(255,255,255,0.1);
+  padding: 10px;
+margin-bottom: 8px;
+    border-radius: 4px
+}
+
+.f-grp {
+  margin-bottom: 15px
+}
+
+.f-grp label {
+    display: block;
+  font-weight: bold;
+margin-bottom: 5px
+}
+
+.f-grp input, .f-grp select {
+  width: 95%;
+    padding: 10px;
+border: 1px solid #ccc;
+    border-radius: 4px
+}
+
+.s-btn {
+    background: #0d6efd;
+  color: #fff;
+border: none;
+    padding: 12px 20px;
+width: 100%;
+  font-weight: bold;
+    border-radius: 4px;
+cursor: pointer
+}
+
+.d-sec {
+  background: #fff;
+    padding: 25px;
+border: 1px solid #ddd;
+    border-radius: 8px
+}
+
+.a-grd {
+    display: flex;
+  flex-wrap: wrap;
+gap: 15px
+}
+
+.a-crd {
+  background: #f8f9fa;
+    border: 1px solid #eee;
+border-left: 5px solid #0d6efd;
+    padding: 15px;
+  width: 30%;
+border-radius: 4px
+}
+
+.c-hdr {
+    display: flex;
+  justify-content: space-between;
+margin-bottom: 10px;
+    border-bottom: 1px solid #eee;
+  padding-bottom: 5px
+}
+
+.s-bdg {
+  background: #e0f2fe;
+    color: #0369a1;
+padding: 3px 8px;
+    font-size: 12px;
+  border-radius: 10px
+}
+
+.dt-txt, .tm-txt {
+    color: #666;
+  font-size: 14px
+}
+
+.c-bdy h3 {
+  margin: 0 0 5px 0;
+    font-size: 18px
+}
+
+.emp {
+    color: #888;
+  font-style: italic
+}
+
+.ftr {
+  text-align: center;
+    padding: 20px;
+margin-top: 30px;
+    background: #222;
+  color: #ccc;
+border-radius: 4px
+}
